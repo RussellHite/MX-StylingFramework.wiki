@@ -11,6 +11,7 @@ This makes up more than 50% of the variables. By default the variables use the B
      $brand-success: 	                    #31AF64;
      $brand-warning: 	                    #f39c12;
      $brand-danger: 	                    #c0392b;
+  ```
 
 *Lines 58 - 102 are variations on these colors*
 
@@ -20,6 +21,7 @@ Variables are used to easily reference the font family you want to use. These va
 *Lines 22 & 23*
   ```$font-primary: 	                        "open_sans", Helvetica, Arial, sans-serif;
 $font-second:                           "open_sans_cond",  Helvetica, Arial, sans-serif;
+  ```
 The other main font variables are font sizes based on the h1 - h6 font tags.
 
 ## Layout Spacing
