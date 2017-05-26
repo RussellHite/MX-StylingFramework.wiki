@@ -1,1 +1,1 @@
-links
+[[my internal link|internal-ref]
