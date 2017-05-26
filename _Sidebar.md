@@ -1,3 +1,3 @@
-[[base folder|base/base]]
-[[base folder|base/mixins]]
-[[base folder|base/reset]]
+[[base|base/base]]
+[[mixins|base/mixins]]
+[[reset|base/reset]]
