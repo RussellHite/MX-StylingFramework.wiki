@@ -1,1 +1,12 @@
-write how the framework is organized
+## Theme Elements
+In any project folder you  can look into the  theme folder and see all the elements that make up the styling of your application.
+#### Styles Folder
+This contains all the  files that contribute to your themes styling. Most of the pages in this wiki are about the files within this folder
+#### index.html
+This file is the page that the Mendix app loads into. This is also where the styling is loaded into. You can edit the imports to css files as well as fonts  like google fonts or typekit here.
+#### favicon.io
+Replace this file with your own .io file to better apply your branding.
+## Style folders
+Within the styles folder there a two important folders a css folder and sass folder. The sass folder contains all the working files and the css is the output of the compiled sass folder.
+#### Style assets
+If you have any images of fonts you need to access in your css you should create folder to house those assets under the css folder. By default the Vanilla theme comes with a fonts folder here. you can easily create a images folder here too for any background image
