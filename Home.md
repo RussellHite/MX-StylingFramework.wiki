@@ -1,4 +1,4 @@
-# Introduction to the Mendix User Interface(UI) Framework
+# Mendix User Interface(UI) Framework
 
 The goal of this wiki is to provide thorough documentation of both default theme included in all projects and Theme packet downloaded from the app store. Create an understanding of how it is structured, how to edit the files and a breakdown of what the css in each file covers.
 
