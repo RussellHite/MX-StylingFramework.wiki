@@ -5,9 +5,9 @@ This makes up more than 50% of the variables. By default the variables use the B
 
 Lines 7-13 define these base variables:
   ```$brand-default: 	                    #ECECEC;
-   $brand-primary: 	                    #011F5B;
+     $brand-primary: 	                    #011F5B;
      $brand-inverse: 	                    #FA672B;
      $brand-info: 	                    #3498db;
      $brand-success: 	                    #31AF64;
      $brand-warning: 	                    #f39c12;
-     $brand-danger: 	                    #c0392b;```
+     $brand-danger: 	                    #c0392b;
