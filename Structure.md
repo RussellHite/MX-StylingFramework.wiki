@@ -1,6 +1,6 @@
 ## Default Vs Vanilla Theme
 We recommend you download and install the Vanilla theme to every project. The default styling and downloadable themes in the app store have extra redundancy in the form of a custom.css file and sass files. This organizational choice just add extra bulk to the theme and creates a greater level of confusion as a whole. This wiki contains documentation on the files included under the Vanilla theme.
-You can view the Vanilla theme in the Mendix app store [here](https://appstore.home.mendix.com/link/app/2681/Mendix/Vanilla-Theme)
+You can view the Vanilla theme in the Mendix app store [here](https://appstore.home.mendix.com/link/app/2681/Mendix/Vanilla-Theme).
 ## Theme Elements
 In any project folder you  can look into the  theme folder and see all the elements that make up the styling of your application.
 #### Styles Folder
