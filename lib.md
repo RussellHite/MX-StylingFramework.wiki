@@ -5,4 +5,4 @@ This file is made up exclusively of @import statements. As mentioned in the [[ab
 
 
 ## Commented out imports
-As a platform we offer a lot of features but to include all the styling for all the features can really increase the size of your css file. Therefore I've commented out a large number of imports in order to reduce the size. However the partials still exist in thier respective folders, so you can include them if you want to.
+As a platform we offer a lot of features but to include all the styling for all the features can really increase the size of your css file. Therefore a large number of imports have been commented out in order to reduce the size. However the partials still exist in thier respective folders, so you can include them if you want to.
