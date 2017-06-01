@@ -1,0 +1,1 @@
+The base folder houses partials needed to reset styling for most html tags and a location for any mixins. 
