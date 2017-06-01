@@ -1,0 +1,1 @@
+Components Folder contains both elements that originate from the bootstrap framework and baseline widgets from the modeler.
