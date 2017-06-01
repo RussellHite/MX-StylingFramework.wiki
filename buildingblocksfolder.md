@@ -1,0 +1,2 @@
+Building blocks folder contains styling for various design patterns such as card or wizard. Design patterns are modular page elements. The partials within are styled in one way but we encourage you to style it to best match your design.
+**NOTE: there are many more partials in the building blocks folder than listed to the right. You can import any of them into your project/theme**
