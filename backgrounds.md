@@ -1,0 +1,1 @@
+This partial provides you with classes to use any of the color variables as a background color.
