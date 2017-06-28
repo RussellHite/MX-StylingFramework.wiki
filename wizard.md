@@ -1,0 +1,1 @@
+This partial refers to a a frequently used design pattern of a wizard.
