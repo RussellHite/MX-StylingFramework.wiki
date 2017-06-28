@@ -25,7 +25,6 @@
     + [[Inputs|inputs]]
     + [[lables|labels]]
     + [[listview|listview]]
-    + [[mendixsso|mendixsso]]
     + [[modal|modal]]
     + [[navigation|navigation]]
     + [[navigation list|navigationlist]]
