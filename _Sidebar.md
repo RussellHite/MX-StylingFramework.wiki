@@ -16,7 +16,6 @@
     + [[buttons|buttons]]
     + [[datagrids|datagrids]]
     + [[dataview|dataview]]
-    + [[dijit-widgets|dijit-widgets]]
     + [[fonts|fonts]]
     + [[glyphicons|glyphicons]]
     + [[grid|grid]]
