@@ -1,0 +1,1 @@
+This partial establishes the `.mx-glyphicon` class. You can adjust the margins to you liking but changing the font-famiy will break this class as the  specific character class are not assigned here.
