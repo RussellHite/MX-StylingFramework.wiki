@@ -1,0 +1,1 @@
+This partial is just a collection of @import declarations to organize the mixins is one place.
