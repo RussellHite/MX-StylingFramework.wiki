@@ -1,0 +1,1 @@
+This partial has basic styling for the dataview.
