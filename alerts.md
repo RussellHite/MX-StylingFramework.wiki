@@ -1,0 +1,1 @@
+This partial shows all the bootstrap classes for alerts and applies the applicable color variables to them.
