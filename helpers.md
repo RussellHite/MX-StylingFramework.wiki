@@ -1,0 +1,1 @@
+This partial contains multiple classes that do various helpful things. This is a good place to store resuseable classes that don't serve a specific widget.
