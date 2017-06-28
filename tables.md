@@ -1,0 +1,1 @@
+This partial has the css for tables used throughout the modeler. This has a table broken down to its constituent part so its easier to style.
