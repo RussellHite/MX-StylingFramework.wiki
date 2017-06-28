@@ -10,7 +10,6 @@
   + [[Building Blocks Folder|buildingblocksfolder]]
     + [[card|card]]
     + [[Wizard|wizard]]
-    + [[Templategrid Profilecard|templategrid-profilecard]]
   + [[Components Folder|componentsfolder]]
     + [[Alerts|alerts]]
     + [[Backgrounds|backgrounds]]
