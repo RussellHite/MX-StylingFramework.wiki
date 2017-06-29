@@ -1,0 +1,1 @@
+This partial is a placeholder for any classes you want to be responsive for either tablet or mobile. You can also use this page to copy the media query and paste it inline on any partial, you want to make responsive.
