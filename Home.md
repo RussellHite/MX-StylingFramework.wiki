@@ -12,4 +12,8 @@ We use Sass (Syntactically Awesome Style Sheets) for our framework. Sass is what
 
 You learn up everything you need to know about Sass at [Sass-lang.com](http://sass-lang.com/guide).
 
+### Bootstrap
+The UI framework is built on top of the front end framework called Bootstrap. In fact we import bootstrap css on every project. So  you can use any bootstrap class on your project. Learn more about Bootstrap classes [here](http://getbootstrap.com/css/).
+
+
 
