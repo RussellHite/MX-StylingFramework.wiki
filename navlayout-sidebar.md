@@ -1,0 +1,1 @@
+This partial is a placeholder for any classes you want within your sidebar content. This is where you can change the background color of the sidebar.
