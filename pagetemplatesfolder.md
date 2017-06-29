@@ -1,0 +1,1 @@
+The page templates folder contains partials that relate to prepackaged layouts in the Modeler. Vanilla has these partials commented out in the lib as it is often easier to start with a blank layout than to  retrofit these layouts to fit your application's needs.
