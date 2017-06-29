@@ -1,1 +1,1 @@
-The mobile folder contains partials that have been tailored for the mobile experience
+The mobile folder contains partials that have been tailored for the mobile experience. These partials have been commented out in the lib.scss file.
