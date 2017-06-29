@@ -1,0 +1,1 @@
+The project folder is designated to house any partials you create for your application. For any styles that don't fit within any of the other partials you can create a partial and put it in this folder for that reason.
