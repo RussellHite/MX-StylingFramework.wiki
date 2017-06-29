@@ -1,0 +1,1 @@
+The mobile folder contains partials that have been tailored for the mobile experience
