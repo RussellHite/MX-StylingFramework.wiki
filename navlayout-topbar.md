@@ -1,0 +1,1 @@
+This partial is a placeholder for any extra classes you want within the topbar content.
