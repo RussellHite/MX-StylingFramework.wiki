@@ -1,0 +1,1 @@
+This partial is a placeholder for any classes you want within your main body content.
