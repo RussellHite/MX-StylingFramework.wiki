@@ -1,0 +1,1 @@
+The Layout folder contains partials that correspond to the layouts that are apart of every Mendix application.
